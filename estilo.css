@@ -45,7 +45,7 @@ button{ font-family:inherit; border:none; background:none; cursor:pointer; }
 
 .logo img{
     display:block;
-    height: 100px;
+    height: 80px;
     width:auto;
     max-width:200px;
     object-fit: contain;
