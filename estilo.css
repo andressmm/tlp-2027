@@ -118,6 +118,8 @@ button{ font-family:inherit; border:none; background:none; cursor:pointer; }
     transform: scale(1.06);
 }
 
+
+
 .hero-content{ margin-top: 28px; position:relative; z-index:2; max-width: 70%; }
 
 .event-date{
@@ -295,3 +297,378 @@ background-image: var(--grain);}
     width:44px; height:44px; border-radius:50%; background:#fff; color: var(--blue-dark);
 }
 .social-icon svg{ width:20px; height:20px; }
+
+.foot{
+    display:block;
+    text-align:center;
+    font-size:10px; font-weight:400; letter-spacing:.5px; color:#fff; margin-top:16px;
+}
+
+
+
+/* ================================================================
+   CONTENIDO DINÁMICO (contenidos.js)
+   Estilos para todo lo que se inyecta dentro de .content_click
+   Depende de las variables ya definidas en :root de estilo.css:
+   --orange / --orange-dark / --blue / --blue-dark / --cream / --dot
+   --font-display / --font-body / --grain
+   Pegar este bloque al final de estilo.css (o linkear este archivo
+   después de estilo.css en el <head>).
+   ================================================================ */
+
+/* ---------- CONTENEDOR GENERAL ---------- */
+.card-section{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    text-align:left;
+    animation: fadeInUp .35s ease;
+}
+
+@keyframes fadeInUp{
+    from{ opacity:0; transform:translateY(8px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+/* ---------- CARD HEADER ----------
+   Dos variantes conviven bajo la misma clase:
+   1) título + icono en fila  (info / cronograma / mayores / infantiles)
+   2) saludo apilado en columna (inscripción / transferencia) */
+.card-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding-bottom:14px;
+    border-bottom:2px dashed var(--dot);
+}
+
+.card-header:not(:has(.card-title)){
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:none;
+    padding-bottom:0;
+    gap:6px;
+}
+
+.card-title{
+    font-family: var(--font-display);
+    font-size:26px;
+    line-height:1.05;
+    letter-spacing:.3px;
+    color:#1a1a1a;
+}
+
+.card-header h1:not(.card-title){
+    font-family: var(--font-display);
+    font-size:30px;
+    line-height:1.05;
+    color:#1a1a1a;
+}
+
+.card-header h3{
+    font-family: var(--font-body);
+    font-weight:500;
+    font-size:14px;
+    color:#4a4a4a;
+}
+
+.card-header-icon,
+.icon_saludo,
+.card-header .icon{
+    font-size:30px;
+    line-height:1;
+    flex-shrink:0;
+}
+
+/* ---------- ACCESOS RÁPIDOS (tarjetas de la sección "info") ---------- */
+.card-container{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    background:#fff;
+    border-radius:16px;
+    padding:16px 18px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    border-left:5px solid var(--orange);
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card:active{
+    transform: scale(.98);
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+.card--mayores{ border-left-color: var(--blue-dark); }
+.card--transferencias{ border-left-color:#1a1a1a; }
+
+.card-text{ display:flex; flex-direction:column; gap:4px; }
+
+.card-link{
+    font-family: var(--font-body);
+    font-weight:700;
+    font-size:15px;
+    color:#1a1a1a;
+}
+
+.card-date{
+    font-size:12px;
+    font-weight:500;
+    color:#8a8a8a;
+}
+
+.card-icon{
+    font-size:24px;
+    width:46px;
+    height:46px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background: var(--cream);
+    flex-shrink:0;
+}
+
+/* ---------- ACORDEÓN (cronograma / info mayores / info infantiles) ---------- */
+.summary_content{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+details{
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 3px 10px rgba(0,0,0,.06);
+    overflow:hidden;
+}
+
+summary{
+    list-style:none;
+    cursor:pointer;
+    padding:16px 18px;
+    font-family: var(--font-body);
+    font-weight:600;
+    font-size:14.5px;
+    color:#1a1a1a;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+summary::-webkit-details-marker{ display:none; }
+
+summary::after{
+    content:'';
+    width:9px;
+    height:9px;
+    border-right:2px solid var(--orange);
+    border-bottom:2px solid var(--orange);
+    transform: rotate(45deg);
+    transition: transform .25s ease;
+    flex-shrink:0;
+    margin-left:10px;
+}
+
+details[open] summary::after{
+    transform: rotate(-135deg);
+}
+
+details[open] summary{
+    border-bottom:1px solid var(--dot);
+}
+
+.content{
+    padding:4px 18px 18px;
+    font-size:13.5px;
+    line-height:1.6;
+    color:#3a3a3a;
+}
+
+.content p{ margin:6px 0; }
+.content strong{ color:#1a1a1a; }
+
+.content .largada{
+    background: rgba(255,74,1,.12);
+    color: var(--orange-dark);
+    padding:1px 6px;
+    border-radius:6px;
+}
+
+.content .red{
+    color:#c0392b;
+    font-weight:600;
+    font-size:12.5px;
+    display:inline-block;
+}
+
+.ul__categorias{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin:8px 0;
+    padding:0;
+}
+
+.ul__categorias li{
+    background: var(--cream);
+    border:1px solid var(--dot);
+    border-radius:999px;
+    padding:4px 12px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.content a.lnk{
+    color: var(--blue-dark);
+    font-weight:700;
+    text-decoration:underline;
+    text-underline-offset:3px;
+}
+
+/* ---------- FORMULARIOS (inscripción / transferencia) ---------- */
+.form{ margin-top:6px; }
+
+.form__form{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.form__input-container{ position:relative; }
+
+.form__form input[type="text"]{
+    width:100%;
+    font-family: var(--font-body);
+    font-size:15px;
+    padding:14px 18px;
+    border-radius:999px;
+    border:2px solid var(--dot);
+    background:#fff;
+    outline:none;
+    transition: border-color .2s ease;
+}
+
+.form__form input[type="text"]:focus{
+    border-color: var(--orange);
+}
+
+.error-message{
+    display:none;
+    color:#c0392b;
+    font-size:12px;
+    font-weight:600;
+    margin-top:6px;
+    padding-left:6px;
+}
+
+.button,
+input[type="submit"].button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    background: var(--orange);
+    color:#fff;
+    font-family: var(--font-body);
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:.5px;
+    padding:16px 20px;
+    border-radius:999px;
+    box-shadow:0 6px 0 var(--orange-dark);
+    cursor:pointer;
+    transition: transform .1s ease, box-shadow .1s ease;
+}
+
+.button:active,
+input[type="submit"].button:active{
+    transform: translateY(3px);
+    box-shadow:0 3px 0 var(--orange-dark);
+}
+
+.trfcode{
+    margin-top:16px;
+    font-size:13px;
+    font-weight:600;
+    text-align:center;
+}
+
+.subrayado a{
+    text-decoration:underline;
+    text-underline-offset:3px;
+    color: var(--blue-dark);
+}
+
+.globo-info{
+    margin-top:14px;
+    background: var(--cream);
+    border:1px dashed var(--dot);
+    border-radius:14px;
+    padding:14px 16px;
+    font-size:12.5px;
+    line-height:1.5;
+    color:#4a4a4a;
+    text-align:center;
+}
+
+/* ---------- TRANSFERENCIA: resultado de la búsqueda ---------- */
+.info__grupos{
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 3px 10px rgba(0,0,0,.06);
+    overflow:hidden;
+    margin-bottom:18px;
+}
+
+.info__grupos-titulo{
+    background: var(--blue-dark);
+    background-image: var(--grain);
+    background-repeat: repeat;
+    color:#fff;
+    font-family: var(--font-body);
+    font-weight:700;
+    font-size:13.5px;
+    padding:12px 16px;
+}
+
+.info__grupos .content{
+    padding:14px 16px;
+}
+
+.error-transferencia{
+    background:#fff;
+    border-radius:14px;
+    border:2px solid #c0392b;
+    padding:20px 18px;
+    text-align:center;
+}
+
+.error-transferencia h2{
+    font-family: var(--font-body);
+    font-size:16px;
+    color:#c0392b;
+    margin-bottom:6px;
+}
+
+.error-transferencia p{
+    font-size:13px;
+    color:#4a4a4a;
+}
+
+/* ---------- ESTADO SIN CONTENIDO ("Aguarde...") ---------- */
+.NoDisp{
+    text-align:center;
+    padding:40px 0;
+    font-size:14px;
+    font-weight:600;
+    color:#8a8a8a;
+}
