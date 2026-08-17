@@ -542,9 +542,6 @@
 <p class='trfcode'>🔄 <span class='subrayado'><a href='#' onclick="clk(event);" id="trf">Tengo un código de transferencia</a></span></p>
          
          
-          <div class="globo-info">
-            Ingresá aquí si reemplazas a un participante y tenés un código de transferencia.
-        </div>
          
          </section>
          </div>` ,   

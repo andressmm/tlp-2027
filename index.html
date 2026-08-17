@@ -27,7 +27,7 @@
 
   </script>
 
-<div class="main">
+<div class="main2">
 
 
         <div class="loading" id="loading">
@@ -79,11 +79,11 @@
   <!-- ================= TRIA LA PAZ / CTA ================= -->
   <section class="renewal-section">
   
-  <div class="content_click">
+  <div class="content_click main">
   
     <img src="img/serenueva.png">
 
-    <a href="#inscripcion" class="cta-button">
+    <a href="#inscripcion" onclick="clk(event);" id="inscripcion_h" class="cta-button">
       INSCRIBITE AQUÍ
       <span class="cta-circle">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -159,7 +159,7 @@
       <a class="social-icon" href="https://www.facebook.com/triatlondelapaz" aria-label="Facebook" target="_blank">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3H13.5V8.4c0-.87.24-1.46 1.5-1.46h1.6V4.35C16.3 4.24 15.4 4.15 14.35 4.15c-2.4 0-4 1.46-4 4.14v2.4H7.9v3h2.45V21h3.15z"/></svg>
       </a>
-      <a class="social-icon" href="#" aria-label="Email">
+      <a class="social-icon" href="#" aria-label="Email" onclick="mostrarmail();">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 6.5l9 6.5 9-6.5"/></svg>
       </a>
 
@@ -206,6 +206,7 @@
 </script>
 <script src="./js/main.js"></script>
         <script src="./js/contenidos.js" ></script>
+         <script src="./js/inscripcion.js" ></script>
 
 </body>
 </html>
