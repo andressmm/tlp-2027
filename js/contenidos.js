@@ -7,6 +7,46 @@
             <div class="card-header-icon">👇</div>
         </div>
 
+
+                   <div class="card-container">
+
+
+            <article class="card card--info">
+                <div class="card-text">
+                    <a href="#" onclick="clk(event);" class="card-link" id="informacion">
+                        Información General del Evento
+                    </a>
+                </div>
+                <div class="card-icon">ℹ️</div>
+            </article>
+
+
+
+                      <article class="card card--mayores">
+                <div class="card-text">
+                    <a href="#" class="card-link" id='mayores' onclick="clk(event);">
+                        Información Estandar
+                    </a>
+                    <div class="card-date">Sábado 17/01/2026</div>
+                </div>
+                <div class="card-icon">👤</div>
+            </article>
+
+
+
+
+
+            
+                      <article class="card card--sprint">
+                <div class="card-text">
+                    <a href="#" class="card-link" id='mayores' onclick="clk(event);">
+                        Información Sprint
+                    </a>
+                    <div class="card-date">Sábado 17/01/2026</div>
+                </div>
+                <div class="card-icon">👤</div>
+            </article>
+
         <div class="card-container">
             <article class="card card--infantiles">
                 <div class="card-text">
@@ -16,16 +56,6 @@
                     <div class="card-date">Viernes 16/01/2026</div>
                 </div>
                 <div class="card-icon">🧒</div>
-            </article>
-
-            <article class="card card--mayores">
-                <div class="card-text">
-                    <a href="#" class="card-link" id='mayores' onclick="clk(event);">
-                        Información Mayores
-                    </a>
-                    <div class="card-date">Sábado 17/01/2026</div>
-                </div>
-                <div class="card-icon">👤</div>
             </article>
 
            
@@ -42,6 +72,274 @@
     </section>`,
 
             
+
+            
+
+      informacion:`
+      
+        <section class="card-section">
+        <div class="card-header">
+            <h1 class="card-title">Información General del Evento</h1>
+            <div class="card-header-icon">👇</div>
+        </div>
+
+  <details>
+    <summary>📢 Presentación del evento</summary>
+    <div class="content">
+<p>El TRIATHLON INTERNACIONAL DE LA PAZ es uno de las competencias de triathlón más antiguas de la República Argentina.</p>
+
+<p>Su primera edición data de 1985, habiéndose llevado a cabo en el último año su edición Nro 41.</p>
+
+<p>Desde 1988 (3ª edición) en adelante hasta nuestros días, el evento constó de una prueba principal desarrollada sobre la distancia Estándar (antes “Olímpica”) y una secundaria y accesoria sobre la distancia Sprint (antes “Short”), reservada ésta última en una primera época para los “Menores” (hoy “Juveniles” o “Juniors”), a la que posteriormente se le agregaron categorías de “Promocionales” (con bicicleta fina) y categorías de MTB.</p>
+
+<p>A partir de esta nueva edición, el evento verá modificado sustancialmente su presentación, dejando atrás su formato anterior, y pasará a constar cada año de <strong>DOS COMPETENCIAS DE DIFERENTE DISTANCIA Y FORMATO, PERO DE IGUAL RELEVANCIA DEPORTIVA, MEDIÁTICA Y POPULAR</strong> (ej.: ambas pasarán a incluir categoría “Elite”; los “ganadores del Triathlon Internacional de La Paz” de cada año serán ahora dos triatletas varones y dos triatletas mujeres, dos por cada formato o distancia – Sprint y Estándar, etc.).</p>
+
+<p>Una de ellas, la más tradicional, se llevará a cabo sobre la <strong>DISTANCIA ESTÁNDAR (2200 / 40 / 10)</strong> con la modalidad <strong>“SIN DRAFTING”</strong>; mientras que la restante –la nueva incorporación, que resulta ser una modificación de la anterior ya existente– lo será sobre la <strong>DISTANCIA SPRINT (1000 / 20 / 5)</strong> con <strong>“DRAFTING”</strong> permitido.</p>
+
+<p>Con esta nueva presentación –dos competencias del mismo nivel de organización, puesta en escena, categorías y premios, el mismo día y en el mismo lugar– se pretende brindar a los triatletas argentinos y extranjeros la posibilidad de competir en nuestro evento cualquiera sea su especialidad o modalidad de preferencia.</p>
+
+    </div>
+</details>
+
+<details>
+    <summary>📅 Fecha</summary>
+    <div class="content">
+        <p>Viernes 15 y Sábado 16 de Enero de 2027.</p>
+    </div>
+</details>
+
+<details>
+    <summary>🏊‍♂️🚴‍♂️🏃‍♂️ Modalidades y distancias</summary>
+    <div class="content">
+        <p><strong>Estándar sin drafting:</strong> 2200 metros de natación, 40 km de ciclismo y 10 km de pedestrismo.</p>
+        <p><strong>Sprint con drafting:</strong> 1000 metros de natación, 20 km de ciclismo y 5 km de pedestrismo.</p>
+        <p><strong>Infantiles:</strong> participantes de 5 a 14 años, con distancias determinadas según la edad.</p>
+    </div>
+</details>
+
+<details>
+    <summary>🗓️ Días de competencia</summary>
+    <div class="content">
+        <p><strong>Infantiles:</strong> viernes 15 de enero.</p>
+        <p><strong>Estándar y Sprint:</strong> sábado 16 de enero.</p>
+    </div>
+</details>
+
+<details>
+    <summary>🗺️ Recorridos</summary>
+    <div class="content">
+        <p><strong>Natación:</strong> se desarrolla en aguas del Río Paraná. Las largadas son desde la costa y la llegada de ambas competencias se realiza en el Puerto La Paz – Muelle Bajo. El recorrido es paralelo a la costa y con corriente a favor. El uso de wetsuit o traje de neoprene está permitido, sujeto a las excepciones establecidas en el Reglamento Técnico.</p>
+        <p><strong>Ciclismo:</strong> recorrido íntegramente sobre la Ruta Provincial N.º 1, con partida y llegada en el Puerto La Paz. El tránsito estará cerrado. Es un recorrido llano, con algunas pendientes muy poco pronunciadas.</p>
+        <p><strong>Pedestrismo:</strong> recorrido íntegramente por las calles de la ciudad. Es llano, con algunas pendientes muy poco pronunciadas.</p>
+    </div>
+</details>
+
+<details>
+    <summary>⏰ Cronograma y horarios</summary>
+    <div class="content">
+
+
+    <p><strong>(Comunes a ambas modalidades)</strong></p>
+
+    <p><strong>MARTES 12:</strong></p>
+    <p>20.00 Hs.: Charla Técnica Obligatoria (Exclusiva para Triatletas Locales)</p>
+
+    <p><strong>JUEVES 14:</strong></p>
+    <p>18.00 Hs. a 22.00 Hs.: Entrega de Kits (en Puerto La Paz)</p>
+    <p>18.00 Hs.: Apertura de Expo Tria 2027 (en Puerto La Paz)</p>
+    <p>20.00 Hs.: Charla Técnica Obligatoria (Lugar a confirmar)</p>
+
+    <p><strong>VIERNES 15:</strong></p>
+    <p>De 8.00 a 22.00 Hs.: Entrega de Kits (en Puerto La Paz)</p>
+    <p>11.00 Hs.: Charla Técnica Obligatoria (Lugar a confirmar)</p>
+    <p>20.00 Hs.: Charla Técnica Obligatoria (Lugar a confirmar)</p>
+    <p>21.00 Hs.: Cena de Carbohidratos (Lugar a confirmar)</p>
+    <p>22.00 Hs.: Cierre Entrega de Kits (en Puerto La Paz)</p>
+    <p>22.00 Hs.: “Movida Pre Triathlon” – Desfile de Triatletas por las calles de la ciudad – Fiesta en Plaza Principal</p>
+
+    <p><strong>SÁBADO 16:</strong></p>
+    <p>9.00 Hs.: Habilitación de Área de Transición</p>
+    <p>11.30 Hs.: Cierre Área de Transición</p>
+    <p>13.15 Hs.: Re-habilitación Áreas de Transición para triatletas</p>
+    <p>13.45 Hs.: Traslado competidores DISTANCIA SPRINT rumbo a la zona de partida</p>
+    <p>14.30 Hs.: Traslado competidores DISTANCIA ESTÁNDAR rumbo a la zona de partida</p>
+    <p>14.30 Hs.: LARGADA DISTANCIA SPRINT</p>
+    <p>15.30 Hs.: Tiempo Estimativo de Llegada del ganador de Distancia Sprint</p>
+    <p>16.20 Hs.: LARGADA DISTANCIA ESTÁNDAR</p>
+    <p>18.15 Hs.: Tiempo Estimativo de Llegada del ganador de Distancia Estándar</p>
+    <p>20.20 Hs.: Finalización tiempo máximo de competencia</p>
+    <p>22.00 Hs.: GRAN NOCHE DEL TRIATHLON INTERNACIONAL – Entrega de Premios - Ceremonia de Premiación - Show de Fuegos Artificiales (en Puerto La Paz)</p>
+
+</div>
+
+</details>
+
+<details>
+    <summary>💳 Inscripciones</summary>
+    <div class="content">
+        <p>Las inscripciones se realizan a través de la página <strong>www.trialapaz.com.ar</strong>.</p>
+     <p></p>
+        <strong><u>VALOR</u></strong>
+
+<p>
+    Los <strong>ARANCELES DE INSCRIPCIÓN</strong> para el
+    <strong>42º TRIATHLON INTERNACIONAL DE LA PAZ</strong> –
+    (tanto para atletas argentinos como extranjeros) serán los siguientes:
+</p>
+
+<strong><u>HASTA EL 01/10/2026</u></strong>
+<p>➡️ ELITE / ESTANDAR / JUVENILES / AG SPRINT / MTB / PARATRIATLON:</p>
+<p>* En un pago de $ 200.000</p>
+<p>* En dos pagos de $ 110.000 c/u (total $ 220.000)</p>
+<p>➡️ INFANTILES:</p>
+<p>* En un pago de $ 90.000</p>
+
+
+<p><strong>CONSIDERACIONES GENERALES SOBRE LOS ARANCELES:</strong></p>
+
+<p>1) Los costos reseñados:</p>
+
+<p>
+    <strong>INCLUYEN</strong> el SEGURO DE ACCIDENTES PERSONALES.
+</p>
+
+<p>
+    2) Para el sistema de aranceles variables
+    <strong>se considera la fecha del deposito.</strong>
+</p>   </div>
+</details>
+
+<details>
+    <summary>🎒 Retiro de kits</summary>
+    <div class="content">
+        <p>Los kits se retiran en la Oficina de Inscripciones del Triathlon Internacional, ubicada en el Puerto de La Paz.</p>
+        <p><strong>Jueves 14:</strong> de 18:00 a 22:00 hs.</p>
+        <p><strong>Viernes 15:</strong> de 08:00 a 21:00 hs.</p>
+      <p>El triatleta deberá presentar:</p>
+<ul>
+    <li>DOCUMENTO NACIONAL DE IDENTIDAD</li>
+    <li>DESLINDE DE RESPONSABILIDAD (en caso que no lo hubiere remitido por vía digital)</li>
+    <li>CERTIFICADO MÉDICO (en caso que no lo hubiere remitido por vía digital)</li>
+</ul>
+
+<p>El triatleta recibirá un kit que contendrá –entre otros elementos y regalos–:</p>
+<ol>
+    <li>Número de competencia o dorsal (de uso obligatorio sólo en la etapa de Pedestrismo)</li>
+    <li>Tres (03) Stickers para identificar su bicicleta y su casco.</li>
+    <li>Stickers temporales para colocar en brazo izquierdo</li>
+    <li>Gorra de natación con su número de corredor</li>
+    <li>Pulsera del triatleta (la misma debe permanecer colocada hasta la finalización del evento)</li>
+    <li>Chip de cronometraje</li>
+</ol>   </div>
+</details>
+
+<details>
+    <summary>🏷️ Pulsera del triatleta</summary>
+    <div class="content">
+     <p>Una pulsera impresa le será colocada al participante en su muñeca al momento de retirar su kit . Esta lo identificará como atleta y deberá ser utilizada durante la totalidad del evento . La misma le permite al participante acceder al “ Área de Transición “ y a la “ Zona de Recuperación Post Competencia “ .</p>
+
+<p>En el caso de los triatletas que corran la distancia ESTANDAR , el color de la pulsera que reciban determinará el cajón o corral en el cual deberá ubicarse el triatleta en la previa a la largada y – en consecuencia – su orden de largada .</p>
+
+<p>No se permitirá a nadie retirar su bicicleta y / o demás indumentaria y/ o elementos de competencia del Área de Transición después de la carrera sin la pulsera colocada en su muñeca.</p> </div>
+</details>
+
+<details>
+    <summary>🏊 Gorra de natación</summary>
+    <div class="content">
+        <p>Cada triatleta recibirá una gorra de natación provista por la organización.</p>
+        <p>La misma será de USO OBLIGATORIO durante la totalidad del recorrido de la etapa de natación . </p>
+        <p>EDe no contar con la gorra provista al momento de la largada , el triatleta no podrá ser de la partida , quedando automáticamente fuera de competencia ( DSQ ) </p>
+    </div>
+</details>
+
+<details>
+    <summary>🏷️ Stickers</summary>
+    <div class="content">
+    <p>  El triatleta recibirá en su kit una PLANCHA con TRES ( 03 ) STICKERS destinados a :</p>
+<p>1 ) Uno de ellos deberá ser colocada bajo el asiento de la bicicleta</p>
+<p>2 ) Los dos restantes en el frente y en el lado izquierdo del casco
+de ciclismo</p>
+<p>Asimismo el triatleta recibirá STICKERS TEMPORALES ( uno , dos , tres o cuatro , dependiendo de su número de competencia ) los cuales deberán ser colocados por el triatleta en la PARTE SUPERIOR DE SU BRAZO IZQUIERDO . 
+Deberán encontrarse colocados desde el momento del ingreso de su bicicleta al Área de Transición y hasta la finalización de la competencia</p>
+
+    </div>
+</details>
+
+<details>
+    <summary>🚲 Áreas de transición</summary>
+    <div class="content">
+       <p>Las ÁREAS DE TRANSICIÓN DE AMBAS MODALIDADES ( Estandar y Sprint ) estarán ubicadas en el Muelle Alto del Puerto de La Paz .</p>
+<p>Habrá un ÁREA DE TRANSICIÓN PARA CADA MODALIDAD : una para los triatletas que compitan en la distancia Estándar y otra para los triatletas que lo hagan en la distancia Sprint. </p>
+<p>Cada triatleta dispondrá de un sector predeterminado para depositar su bicicleta el cual estará identificado con su número colocado en el rack.</p>
+<p>Bajo ninguna circunstancia podrá el triatleta cambiar ese lugar predeterminado: su incumplimiento acarreará su inmediata descalificación. </p>
+
+    </div>
+</details>
+
+<details>
+    <summary>⚠️ Ingreso obligatorio de bicicletas al Área de Transición</summary>
+    <div class="content">
+      <p>El check-in obligatorio de bicicletas e indumentaria de competencia se llevará a cabo el día SABADO 16 de ENERO en horario de 9,00 a 11,30 horas.</p>
+
+<p>El triatleta deberá presentarse dentro del horario establecido con las siguientes condiciones :</p>
+
+<ol type="a">
+    <li>Casco colocado con stickers en frente y lado izquierdo</li>
+    <li>Bicicleta con el sticker colocado bajo el asiento</li>
+    <li>Número de competencia ( dorsal ) colocado en la cintura</li>
+    <li>Stickers temporales con su número de competencia colocados en la parte superior de su brazo izquierdo ( entre el hombro y el codo )</li>
+    <li>Chip de competencia colocado en el tobillo de la pierna izquierda</li>
+    <li>Pulsera de Identificación del Atletas colocada</li>
+</ol>
+
+<p>Una vez controlado por el equipo de jueces el estricto cumplimiento de estas condiciones así como el buen estado técnico y mecánico de su bicicleta , el triatleta recibirá de parte de un miembro del staff de organización un CANASTO en cual - durante el transcurso de la competencia - depositará sus pertenencias y el cual deberá ser colocado estrictamente debajo del número que indica su sector en los racks.</p>
+
+<p>Una vez ingresada la bicicleta al área de transición no podrá ser removida hasta la salida obligatoria de las mismas.</p>   </div>
+</details>
+
+<details>
+    <summary>⏱️ Chip de registro de tiempos</summary>
+    <div class="content">
+      <p>Su chip de registro de tiempos le será entregado al momento del retiro del kit.</p>
+
+<p>Antes de finalizar el trámite de retiro del kit deberá verificar que el nombre que figura en el chip de registro de tiempos coincida con su número.</p>
+
+<p>El chip debe llevarse en todo momento de la competencia en el tobillo izquierdo.</p>
+
+<p>En el caso de aquel triatleta que opte por no largar la competencia es su obligación y responsabilidad devolver y entregar su chip a un miembro del Staff de Organización.</p>
+
+<p>El chip deberá ser devuelto después del evento: le será retirado por miembros del Staff al momento de retirar el triatleta su bicicleta y demás pertenencias del Área de Transición.</p>
+
+<p>En caso de no reintegrarlo deberá abonar el costo del mismo , no hacerlo implicará la descalificación del triatleta en futuras ediciones del Triatlón Internacional de La Paz</p>    </div>
+</details>
+
+<details>
+    <summary>🗣️ Charlas técnicas obligatorias</summary>
+    <div class="content">
+       <p>Las Charlas Técnicas Obligatorias se realizarán en lugar a confirmar, en las cuales se brindarán detalles de cada una de las competencias de las dos modalidades (Sprint y Estandar) , en especial aspectos atinentes a horarios , recorridos , reglamentos y demás consideraciones , así como permitirá a los participantes llevar a cabo todas las consultas para despejar sus dudas.</p>
+
+<p>Las mismas se llevarán a cabo en los siguientes días y horarios :</p>
+<ul>
+    <li>Martes 12 de Enero - 20 hs ( obligatoria para triatletas locales )</li>
+    <li>Jueves 14 de Enero - 20 hs</li>
+    <li>Viernes 15 de Enero - 11 hs</li>
+    <li>Viernes 15 de Enero - 19 hs</li>
+</ul>
+
+<p>Será OBLIGATORIO para todo triatleta participar de solo UNA de ellas.</p>
+
+<p>Su incumplimiento acarreará sanciones.</p>    </div>
+</details>
+
+
+      
+      `,
+
+
+
+
+
+
    
       cronograma: `
 
@@ -263,6 +561,7 @@
 </div>
     </section>
       `,
+
 
 
 
