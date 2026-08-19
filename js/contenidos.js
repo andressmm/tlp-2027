@@ -1429,6 +1429,7 @@ Deber√°n encontrarse colocados desde el momento del ingreso de su bicicleta al √
 
     contenidos.mayores_h = contenidos.mayores;
         contenidos.info_h   = contenidos.informacion;
+        contenidos.sprint_h   = contenidos.sprint;
 
     contenidos.infantiles_h = contenidos.infantiles;
     contenidos.inscripcion_h = contenidos.inscripcion;
