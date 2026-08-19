@@ -245,7 +245,9 @@ button{ font-family:inherit; border:none; background:none; cursor:pointer; }
     background-image: var(--grain);
     background-repeat: repeat;
     padding: 0 20px 30px;
-    display:flex; gap:14px;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:10px;
 }
 
 .info-card{
@@ -261,6 +263,10 @@ button{ font-family:inherit; border:none; background:none; cursor:pointer; }
 .info-card--orange{ background: var(--orange); 
 background-image: var(--grain);}
 .info-card--blue{ background: var(--blue-dark); border:2px solid rgba(255,255,255,.25); 
+background-image: var(--grain);}
+.info-card--green{ background: var(--green-dark); 
+background-image: var(--grain);}
+.info-card--red{ background: var(--light-red); 
 background-image: var(--grain);}
 
 .info-card svg.info-icon{ width:36px; height:36px; color:#fff; margin-bottom:14px; }
@@ -539,6 +545,10 @@ details[open] summary{
     font-weight:700;
     text-decoration:underline;
     text-underline-offset:3px;
+}
+
+li {
+  margin-left: 10px; /* Ajusta el valor a tu gusto (ej. 15px, 2rem, etc.) */
 }
 
 /* ---------- FORMULARIOS (inscripción / transferencia) ---------- */
