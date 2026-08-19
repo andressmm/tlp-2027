@@ -30,7 +30,7 @@
                    
                     <div class="card-date">Sábado 16/01/2027</div>
                 </div>
-                <div class="card-icon">👤</div>
+                <div class="card-icon">⭐</div>
             </article>
  </a>
 
@@ -45,7 +45,7 @@
                    
                     <div class="card-date">Sábado 16/01/2027</div>
                 </div>
-                <div class="card-icon">👤</div>
+                <div class="card-icon">🚀</div>
             </article>
  </a>
 

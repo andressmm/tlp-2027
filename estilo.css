@@ -449,6 +449,7 @@ background-image: var(--grain);}
     flex-shrink:0;
 }
 
+
 /* ---------- ACORDEÓN (cronograma / info mayores / info infantiles) ---------- */
 .summary_content{
     display:flex;
