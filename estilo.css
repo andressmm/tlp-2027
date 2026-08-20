@@ -694,12 +694,13 @@ input[type="submit"].button:active{
 .dev-credit{
     display:flex;
     justify-content:flex-end;
-    margin-top:14px;
+    margin-top:1px;
     padding-right:4px;
+    margin-bottom:0px;
 }
 .dev-credit img{
-    height:20px;
+    height:16px;
     width:auto;
-    opacity:.8;
+    opacity:.7;
     display:block;
 }
