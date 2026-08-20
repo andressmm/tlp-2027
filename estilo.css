@@ -690,3 +690,16 @@ input[type="submit"].button:active{
     font-weight:600;
     color:#8a8a8a;
 }
+
+.dev-credit{
+    display:flex;
+    justify-content:flex-end;
+    margin-top:14px;
+    padding-right:4px;
+}
+.dev-credit img{
+    height:20px;
+    width:auto;
+    opacity:.8;
+    display:block;
+}
